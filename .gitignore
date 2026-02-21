@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv
+artifacts/
+third_party/
+PhenoSnap/
